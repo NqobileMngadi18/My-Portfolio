@@ -1,0 +1,60 @@
+
+/* GLOBAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* COLOUR VARIABLES */
+
+:root {
+    --background: #0B1120;
+    --surface: #111B2E;
+    --primary: #D6AD60;
+    --text-primary: #F5F5F5;
+    --text-secondary: #A0A9B8;
+    --border: #253149;
+}
+
+/* BODY */
+
+body {
+    background-color: var(--background);
+    color: var(--text-primary);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* LINKS */
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* BUTTONS */
+
+.primary-button {
+    background-color: var(--primary);
+    color: #0B1120;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+    .primary-button:hover {
+        background-color: #E8C47E;
+        transform: translateY(-2px);
+    }
+
+/* SECTION CONTAINER */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}

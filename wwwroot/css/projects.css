@@ -1,0 +1,114 @@
+﻿
+/* PROJECTS SECTION */
+
+.projects-section {
+    padding: 100px 0;
+    min-height: 85vh;
+}
+
+.projects-heading {
+    margin-bottom: 55px;
+}
+
+    .projects-heading h1 {
+        font-size: 50px;
+        font-weight: 800;
+        margin-bottom: 20px;
+    }
+
+        .projects-heading h1 span {
+            color: var(--primary);
+        }
+
+.projects-intro {
+    color: var(--text-secondary);
+    max-width: 650px;
+    line-height: 1.8;
+}
+
+/* PROJECT GRID */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* PROJECT CARD */
+
+.project-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 30px;
+    transition: 0.3s ease;
+}
+
+    .project-card:hover {
+        transform: translateY(-5px);
+        border-color: var(--primary);
+    }
+
+.project-card-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.project-category {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.project-status {
+    color: var(--text-secondary);
+    font-size: 11px;
+    border: 1px solid var(--border);
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.project-card h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.project-description {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* TECHNOLOGIES */
+
+.technology-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.technology-tag {
+    background-color: #1C2940;
+    color: var(--primary);
+    padding: 7px 12px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-heading h1 {
+        font-size: 38px;
+    }
+}

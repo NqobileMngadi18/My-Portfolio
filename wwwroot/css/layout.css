@@ -1,0 +1,67 @@
+﻿
+/* HEADER */
+
+.site-header {
+    width: 100%;
+    padding: 22px 0;
+    background-color: var(--background);
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* BRAND */
+
+.brand {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+    .brand span {
+        color: var(--primary);
+    }
+
+/* NAVIGATION */
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-link {
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+    .nav-link:hover {
+        color: var(--primary);
+    }
+
+/* CONTACT BUTTON */
+
+.contact-button {
+    font-size: 13px;
+}
+
+/* RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    .nav-container {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .navigation {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+}

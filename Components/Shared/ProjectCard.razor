@@ -1,0 +1,39 @@
+﻿@using MyPortfolio.Models;
+
+<div class="project-card">
+
+    <div class="project-card-header">
+
+        <span class="project-category">
+            @Project.Category
+        </span>
+
+        <span class="project-status">
+            @Project.Status
+        </span>
+
+    </div>
+
+    <h3>@Project.Title</h3>
+
+    <p class="project-description">
+        @Project.Description
+    </p>
+
+    <div class="technology-list">
+
+        @foreach (var technology in Project.Technologies)
+        {
+            <span class="technology-tag">
+                @technology
+            </span>
+        }
+
+    </div>
+
+</div>
+
+@code {
+    [Parameter]
+    public Project Project { get; set; }
+}

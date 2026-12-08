@@ -1,0 +1,122 @@
+﻿@page "/projects"
+@using MyPortfolio.Models
+@using MyPortfolio.Components.Shared
+
+<PageTitle>Projects | Liyema Bokwe</PageTitle>
+
+<section class="projects-section">
+
+    <div class="container">
+
+        <div class="projects-heading">
+
+            <p class="section-subtitle">
+                MY WORK
+            </p>
+
+            <h1>
+                Featured <span>Projects.</span>
+            </h1>
+
+            <p class="projects-intro">
+                A collection of applications and software
+                development projects that demonstrate my
+                technical skills and problem-solving abilities.
+            </p>
+
+        </div>
+
+        <div class="projects-grid">
+
+            @foreach (var project in projects)
+            {
+                <ProjectCard Project="project" />
+            }
+
+        </div>
+
+    </div>
+
+</section>
+
+@code {
+
+    private List<Project> projects = new List<Project>
+    {
+        new Project
+        {
+            Title = "Ubuntu Intelligence Compass",
+            Category = "Fintech Application",
+            Description = "A financial intelligence application focused on helping users understand their finances, manage money and explore wealth-building opportunities.",
+            Technologies = new List<string>
+            {
+                "C#",
+                ".NET MAUI",
+                "SQLite",
+                "MVVM"
+            },
+            Status = "In Development"
+        },
+
+        new Project
+        {
+            Title = "Natesa Application",
+            Category = "Event Management",
+            Description = "A collaborative application project focused on managing sporting events, participants and event-related information.",
+            Technologies = new List<string>
+            {
+                "Database Management",
+                "MySQL",
+                "Git",
+                "GitHub"
+            },
+            Status = "In Development"
+        },
+
+        new Project
+        {
+            Title = "Weather Application",
+            Category = "API Integration",
+            Description = "A weather application that retrieves real-time weather information using an external weather API and device geolocation.",
+            Technologies = new List<string>
+            {
+                "C#",
+                ".NET MAUI",
+                "REST API",
+                "JSON"
+            },
+            Status = "Completed"
+        },
+
+        new Project
+        {
+            Title = "AllNaturalsShop",
+            Category = "E-Commerce",
+            Description = "An organic wellness shopping application featuring product catalogues, customer management and database-driven functionality.",
+            Technologies = new List<string>
+            {
+                "C#",
+                ".NET MAUI",
+                "SQLite",
+                "MVVM"
+            },
+            Status = "In Development"
+        },
+
+        new Project
+        {
+            Title = "ChuckNorrisJokesApp",
+            Category = "API Integration",
+            Description = "A joke application that integrates multiple external APIs to retrieve and display random jokes.",
+            Technologies = new List<string>
+            {
+                "C#",
+                ".NET MAUI",
+                "REST API",
+                "JSON"
+            },
+            Status = "Completed"
+        }
+    };
+
+}

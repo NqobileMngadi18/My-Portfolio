@@ -1,0 +1,88 @@
+﻿
+/* ABOUT SECTION */
+
+.about-section {
+    padding: 100px 0;
+    min-height: 85vh;
+}
+
+.about-heading {
+    margin-bottom: 55px;
+}
+
+.section-subtitle {
+    color: var(--primary);
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.about-heading h1 {
+    font-size: 50px;
+    font-weight: 800;
+}
+
+    .about-heading h1 span {
+        color: var(--primary);
+    }
+
+/* CONTENT */
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 70px;
+}
+
+.about-text h2 {
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.about-text p {
+    color: var(--text-secondary);
+    line-height: 1.9;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+/* DETAIL CARDS */
+
+.about-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.detail-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    padding: 25px 18px;
+    border-radius: 8px;
+}
+
+    .detail-card h3 {
+        color: var(--primary);
+        font-size: 30px;
+        margin-bottom: 15px;
+    }
+
+    .detail-card p {
+        color: var(--text-secondary);
+        font-size: 14px;
+    }
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .about-heading h1 {
+        font-size: 38px;
+    }
+}
